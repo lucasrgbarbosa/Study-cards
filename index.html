@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gerador de Cards de Estudo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Meus Cards de Estudo</h1>
+      <div id="advice-container">Carregando dose de sabedoria...</div>
+    </header>
+
+    <main class="input-group">
+      <form id="card-form">
+        <div class="form-control">
+          <label for="topic">Tópico de Estudo</label>
+          <input type="text" id="topic" placeholder="Ex: Flexbox" required />
+        </div>
+
+        <div class="form-control">
+          <label for="description">Descrição</label>
+          <textarea
+            id="description"
+            rows="3"
+            placeholder="O Flexbox é um modelo de layout..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" id="btn-add">Adicionar Card</button>
+      </form>
+    </main>
+
+    <section id="cards-container"></section>
+  </body>
+  <script src="js/script.js"></script>
+</html>
